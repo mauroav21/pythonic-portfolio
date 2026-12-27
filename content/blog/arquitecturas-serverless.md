@@ -2,6 +2,7 @@
 title: "Arquitecturas serverless: patrones, orquestación y lo que nadie te cuenta del día dos"
 date: 2026-09-30
 description: "Qué es y qué no es serverless, patrones de arquitectura (API, eventos, fan-out, flujos con Step Functions, tuberías de datos), manejo de errores por capa, pruebas, observabilidad, costos con números y anti-patrones."
+cover: /images/covers/arquitecturas-serverless.jpg
 tags: [Serverless, AWS, Arquitectura]
 ---
 

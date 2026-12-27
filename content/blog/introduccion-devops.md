@@ -2,6 +2,7 @@
 title: "DevOps a fondo: cultura, prácticas y cómo empezar sin crear otro silo"
 date: 2026-10-26
 description: "El problema que DevOps resuelve, qué es y qué no es, CALMS, prácticas técnicas (IaC, CI/CD, observabilidad, SLO), gestión de incidentes y postmortems sin culpables, ingeniería de plataforma, métricas DORA y un plan de adopción de 90 días."
+cover: /images/covers/introduccion-devops.jpg
 tags: [DevOps, Cultura, Automatización]
 ---
 

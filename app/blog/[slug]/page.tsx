@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
@@ -28,7 +29,13 @@ export function generateStaticParams(): Params[] {
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
-  return { title: post.title, description: post.description };
+  const images = [{ url: post.cover, width: 1200, height: 630 }];
+  return {
+    title: post.title,
+    description: post.description,
+    openGraph: { title: post.title, description: post.description, type: "article", images },
+    twitter: { card: "summary_large_image", images },
+  };
 }
 
 export default async function PostPage({ params }: { params: Promise<Params> }) {
@@ -50,6 +57,16 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         {post.tags.length > 0 ? (
           <p className="mt-4 text-sm text-muted-foreground">{post.tags.join(" · ")}</p>
         ) : null}
+
+        <Image
+          src={post.cover}
+          alt=""
+          width={1200}
+          height={630}
+          priority
+          unoptimized
+          className="mt-8 h-auto w-full max-w-3xl rounded-md"
+        />
 
         <div className={prose}>
           <Markdown>{post.content}</Markdown>

@@ -1,34 +1,25 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/ui/reveal";
 import { formatDate, type Post } from "@/lib/blog";
+import { artFor, THEMES, themeFor } from "@/lib/covers";
 
-const PALETTE: [string, string][] = [
-  ["#0b3a6b", "#2997ff"],
-  ["#3a1f5c", "#b46bff"],
-  ["#0f4b3a", "#2fd6a0"],
-  ["#5c2b12", "#ff8a3d"],
-  ["#4a1230", "#ff5c9a"],
-  ["#2a3f0f", "#b5e04a"],
-];
-
-function colorFor(tag = "") {
-  let h = 0;
-  for (const ch of tag) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return PALETTE[h % PALETTE.length];
-}
-
-function cover(post: Post) {
-  const [from, to] = colorFor(post.tags[0]);
-  return { backgroundImage: `linear-gradient(135deg, ${from}, ${to})` };
+function thumb(post: Post) {
+  return {
+    backgroundImage: `url(${artFor(post.tags[0])})`,
+    backgroundSize: "auto 135%",
+    backgroundPosition: "right center",
+    backgroundColor: "#040913",
+  };
 }
 
 function Badge({ post }: { post: Post }) {
-  const [, to] = colorFor(post.tags[0]);
+  const color = THEMES[themeFor(post.tags[0])];
   if (!post.tags[0]) return null;
   return (
     <span
       className="inline-block rounded-sm px-2.5 py-1 text-[11px] font-bold tracking-wider text-[#0a0d14] uppercase"
-      style={{ backgroundColor: to }}
+      style={{ backgroundColor: color }}
     >
       {post.tags[0]}
     </span>
@@ -66,21 +57,22 @@ export function BlogIndex({ posts }: { posts: Post[] }) {
         <SectionHeader centered>Lo último</SectionHeader>
 
         <Reveal>
-          <Link
-            href={`/blog/${featured.slug}`}
-            className="group relative flex min-h-80 flex-col justify-end gap-3 overflow-hidden rounded-md p-6 sm:min-h-96 sm:p-8"
-            style={cover(featured)}
-          >
-            <span className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-            <div className="relative">
-              <Badge post={featured} />
-              <h3 className="mt-3 max-w-xl text-2xl leading-tight font-bold tracking-tight text-white text-balance transition-opacity group-hover:opacity-90 sm:text-3xl">
-                {featured.title}
-              </h3>
-              <p className="mt-3 text-sm text-white/80">
-                {formatDate(featured.date)} · {featured.readingMinutes} min de lectura
-              </p>
-            </div>
+          <Link href={`/blog/${featured.slug}`} className="group block space-y-3">
+            <Image
+              src={featured.cover}
+              alt=""
+              width={1200}
+              height={630}
+              priority
+              unoptimized
+              className="h-auto w-full rounded-md transition-opacity group-hover:opacity-90"
+            />
+            <h3 className="text-2xl leading-tight font-bold tracking-tight text-balance transition-colors group-hover:text-accent sm:text-3xl">
+              {featured.title}
+            </h3>
+            <p className="text-sm text-muted-foreground">
+              {formatDate(featured.date)} · {featured.readingMinutes} min de lectura
+            </p>
           </Link>
         </Reveal>
 
@@ -95,7 +87,7 @@ export function BlogIndex({ posts }: { posts: Post[] }) {
               >
                 <div
                   className="flex h-40 shrink-0 items-start rounded-md p-3 sm:h-36 sm:w-56"
-                  style={cover(post)}
+                  style={thumb(post)}
                 >
                   <Badge post={post} />
                 </div>
@@ -126,7 +118,7 @@ export function BlogIndex({ posts }: { posts: Post[] }) {
               <li key={tag} className="flex items-center gap-3 border-b border-border py-2.5 text-sm">
                 <span
                   className="size-2 rounded-full"
-                  style={{ backgroundColor: colorFor(tag)[1] }}
+                  style={{ backgroundColor: THEMES[themeFor(tag)] }}
                 />
                 <span className="flex-1 text-muted-foreground">{tag}</span>
                 <span className="text-xs text-muted-foreground">{n}</span>
@@ -141,7 +133,7 @@ export function BlogIndex({ posts }: { posts: Post[] }) {
             {posts.slice(1, 5).map((post) => (
               <li key={post.slug}>
                 <Link href={`/blog/${post.slug}`} className="group block space-y-2">
-                  <div className="flex h-20 items-start rounded-md p-2" style={cover(post)}>
+                  <div className="flex h-20 items-start rounded-md p-2" style={thumb(post)}>
                     <Badge post={post} />
                   </div>
                   <p className="line-clamp-3 text-sm leading-snug font-semibold transition-colors group-hover:text-accent">
