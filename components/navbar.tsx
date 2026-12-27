@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 const links = [
   { href: "/#experience", label: "Trayectoria" },
   { href: "/#work", label: "Proyectos" },
-  { href: "/#leadership", label: "Liderazgo" },
+  { href: "/#leadership", label: "Comunidad" },
   { href: "/#talks", label: "Charlas" },
   { href: "/blog", label: "Blog" },
   { href: "/#contact", label: "Contacto" },
