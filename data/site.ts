@@ -8,7 +8,7 @@ export const site = {
   username: "@mauroav.dev",
   email: "contacto@mauroav.dev",
   location: "Saltillo, México",
-  role: "Computer Systems Engineering | Co-founder & CEO @ Zikit | FullStack Developer @ Grupo Server",
+  role: "Computer Systems Engineering | Co-founder @ Zikit | FullStack Developer @ Grupo Server",
   greeting: "Hola, soy Mauro Alvarado.",
   url: "https://mauroav.dev",
   github: "https://github.com/mauroav21",
@@ -20,7 +20,7 @@ export const site = {
 export const seo = {
   title: `${site.name} | Portfolio`,
   description:
-    "Portfolio de Mauro Alvarado — Computer Systems Engineer, Co-founder & CEO de Zikit y FullStack Developer, especializado en DevOps y ecosistemas cloud-native.",
+    "Portfolio de Mauro Alvarado — Computer Systems Engineer, Co-founder de Zikit y FullStack Developer, especializado en DevOps y ecosistemas cloud-native.",
   keywords: [
     "Mauro Alvarado",
     "portfolio",
@@ -37,13 +37,13 @@ export const seo = {
 } as const;
 
 export const aboutText = [
-  "Soy Computer Systems Engineer, cofundador y CEO de Zikit y FullStack Developer Engineer en Grupo Server, con una especialización profunda en DevOps y ecosistemas cloud-native. Mi carrera está impulsada por la pasión por el cómputo en la nube, el liderazgo técnico y la transformación digital a través de infraestructura escalable.",
+  "Soy Computer Systems Engineer, cofundador de Zikit y FullStack Developer Engineer en Grupo Server, con una especialización profunda en DevOps y ecosistemas cloud-native. Mi carrera está impulsada por la pasión por el cómputo en la nube, el liderazgo técnico y la transformación digital a través de infraestructura escalable.",
   "Además de mi rol como ingeniero, tengo un historial comprobado construyendo y liderando comunidades tecnológicas de alto impacto.",
 ] as const;
 
 export const leadership = {
   intro:
-    "Ingeniero de software y CEO de Zikit. Reúno a estudiantes y profesionales alrededor de la nube, el código y el aprendizaje compartido: mentorías, talleres y espacios donde el talento local crece junto.",
+    "Ingeniero de software y cofundador de Zikit. Reúno a estudiantes y profesionales alrededor de la nube, el código y el aprendizaje compartido: mentorías, talleres y espacios donde el talento local crece junto.",
   statement:
     "Una comunidad fuerte no se mide en miembros, sino en las personas que logran dar el siguiente paso gracias a ella.",
   principles: [

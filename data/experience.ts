@@ -8,10 +8,10 @@ import type { TimelineEntry } from "./types";
 export const experience: TimelineEntry[] = [
   {
     icon: Rocket,
-    title: "Co-founder & CEO",
+    title: "Co-founder",
     subtitle: "Zikit",
     description:
-      "Cofundador y CEO de Zikit, liderando la visión de producto, la estrategia técnica y el crecimiento del equipo. Responsable de la arquitectura de la plataforma y de la toma de decisiones de negocio y tecnología.",
+      "Cofundador de Zikit, liderando la visión de producto, la estrategia técnica y el crecimiento del equipo. Responsable de la arquitectura de la plataforma y de la toma de decisiones de negocio y tecnología.",
     date: "2026 — En Curso",
     location: "Saltillo, México",
   },
