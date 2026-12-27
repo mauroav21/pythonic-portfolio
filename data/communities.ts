@@ -7,12 +7,12 @@ export const leadershipPhotos = [
   {
     src: "/images/leadership/auditorio.jpg",
     alt: "Auditorio lleno de estudiantes durante una charla sobre TI, OT y la nube",
-    caption: "Charla sobre TI, OT y la nube",
+    caption: "Eventos que he organizado, Congreso SITEC 2024",
   },
   {
     src: "/images/leadership/impacto.jpg",
     alt: "Mauro presentando sobre el impacto de las competencias de programación",
-    caption: "Impacto de la programación competitiva",
+    caption: "Presentación de resultados de programación competitiva (ICPC MX)",
   },
   {
     src: "/images/leadership/community-day.jpg",
@@ -22,7 +22,7 @@ export const leadershipPhotos = [
   {
     src: "/images/leadership/cloud-clubs.jpg",
     alt: "Auditorio lleno con las banderas de Cloud Clubs y sudo",
-    caption: "Evento de Cloud Clubs",
+    caption: "Cierre AWS Student Community Day México 2026",
   },
   {
     src: "/images/leadership/laboratorio.jpg",
@@ -32,7 +32,7 @@ export const leadershipPhotos = [
   {
     src: "/images/leadership/escalera.jpg",
     alt: "Foto grupal de la comunidad en la escalinata de un edificio histórico",
-    caption: "Encuentro de comunidades en la nube",
+    caption: "Primer meetup AWS SBG + Softtek",
   },
   {
     src: "/images/leadership/dinamica.jpg",
@@ -42,12 +42,12 @@ export const leadershipPhotos = [
   {
     src: "/images/leadership/grupo.jpg",
     alt: "Foto grupal de estudiantes y organizadores al cierre de un evento",
-    caption: "Cierre de evento con la comunidad",
+    caption: "Cierre conferencia de impacto ambiental, Oficina Verde",
   },
   {
     src: "/images/leadership/videollamada.jpg",
     alt: "Sesión en laboratorio con ponentes conectados por videollamada",
-    caption: "Sesión híbrida con ponentes remotos",
+    caption: "Conferencia remota por diferentes campus del TecNM",
   },
   {
     src: "/images/leadership/pasillo.jpg",
