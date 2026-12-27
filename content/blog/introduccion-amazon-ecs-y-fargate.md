@@ -2,6 +2,7 @@
 title: "Amazon ECS y Fargate a fondo: de la definición de tarea al despliegue sin sobresaltos"
 date: 2026-10-30
 description: "Cómo funcionan clústeres, servicios y tareas, dimensionamiento en Fargate, redes y roles, despliegues con rollback automático, apagado ordenado, Spot, costos con un ejemplo y los errores que dejan tareas atascadas."
+cover: /images/covers/introduccion-amazon-ecs-y-fargate.jpg
 tags: [AWS, ECS, Fargate, Contenedores]
 ---
 
